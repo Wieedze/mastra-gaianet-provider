@@ -1,0 +1,36 @@
+{
+  "name": "mastra-gaianet-provider",
+  "version": "0.1.0",
+  "description": "GaiaNet provider for Mastra AI framework",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mastra",
+    "gaianet",
+    "ai",
+    "llm",
+    "provider",
+    "decentralized",
+    "openai-compatible"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "dependencies": {
+    "@ai-sdk/openai-compatible": "^0.2.14"
+  },
+  "peerDependencies": {
+    "@mastra/core": ">=0.10.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
